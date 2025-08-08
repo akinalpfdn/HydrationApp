@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "HydrationApp",
+    "slug": "hydration-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "newArchEnabled": true,
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.akinalpfdn.hydrationapp"
+    },
+    "web": {},
+    "extra": {
+      "eas": {
+        "projectId": "b1c4b39d-d061-4b98-943e-19bc26a88524"
+      }
+    }
+  }
+}
